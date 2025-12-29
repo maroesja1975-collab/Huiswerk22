@@ -1,0 +1,11 @@
+.footer-custom {
+  min-height: 200px;
+  background-color: #eaeaea !important;
+}
+.header-banner {
+  width: 100%;
+  height: 200px; /* pas hoogte aan */
+  background-image: url("headerfoto.jpg");
+  background-size: cover;
+  background-position: center;
+}
